@@ -66,7 +66,7 @@ function! lsp_settings#profile#edit_local(...) abort
     let l:root = a:1
   endif
   if l:root ==# ''
-    let l:root = lsp_settings#root_path(['.vim-lsp-settings'])
+    let l:root = lsp_settings#root_path(['.vim-lsp-settings/'])
   endif
   if empty(l:root)
     let l:root = getcwd()
@@ -107,7 +107,7 @@ function! lsp_settings#profile#status() abort
     endfor
   endfor
 
-  for l:server in uniq(sort(l:servers))
+  for l:server in sort(l:servers)
     if index(l:active_servers, l:server) != -1
       let l:status = lsp#get_server_status(l:server)
       echon l:server . ': '

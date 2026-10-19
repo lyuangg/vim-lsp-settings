@@ -388,7 +388,7 @@
   "erlang": [
     {
       "command": "erlang-ls",
-      "url": "https://github.com/elm-tooling/elm-language-server",
+      "url": "https://github.com/erlang-ls/erlang_ls",
       "description": "The Erlang Language Server",
       "requires": [
         "make",
@@ -514,6 +514,24 @@
           "glsl",
           "geom",
           "frag"
+        ],
+        "name": "tikhomirov/vim-glsl"
+      }
+    },
+    {
+      "command": "glsl_analyzer",
+      "url": "https://github.com/nolanderc/glsl_analyzer",
+      "description": "Language server for GLSL",
+      "requires": [],
+      "vim_plugin": {
+        "extensions": [
+          "vert",
+          "tesc",
+          "tese",
+          "glsl",
+          "geom",
+          "frag",
+          "comp"
         ],
         "name": "tikhomirov/vim-glsl"
       }
@@ -1447,8 +1465,8 @@
     },
     {
       "command": "digestif",
-      "url": "https://github.com/latex-lsp/texlab",
-      "description": "An implementation of the Language Server Protocol for LaTeX",
+      "url": "https://github.com/astoff/digestif",
+      "description": "A language server for TeX and friends",
       "requires": [
         "luarocks"
       ]
@@ -1670,22 +1688,6 @@
       "command": "ty",
       "url": "https://github.com/astral-sh/ty",
       "description": "An extremely fast Python type checker and language server.",
-      "requires": [
-        "python3"
-      ]
-    },
-    {
-      "command": "ruff-lsp",
-      "url": "https://github.com/charliermarsh/ruff-lsp",
-      "description": "A Language Server Protocol implementation for Ruff.",
-      "requires": [
-        "py"
-      ]
-    },
-    {
-      "command": "ruff-lsp",
-      "url": "https://github.com/charliermarsh/ruff-lsp",
-      "description": "A Language Server Protocol implementation for Ruff.",
       "requires": [
         "python3"
       ]
@@ -2479,18 +2481,6 @@
       "config": {
         "refresh_pattern": "\\%([bwtglsav]:\\k*\\|\\k\\+\\)$"
       },
-      "root_uri_patterns": [
-        ".vim/",
-        "vimfiles/"
-      ]
-    },
-    {
-      "command": "vimscript-language-server",
-      "url": "https://github.com/google/vimscript-language-server",
-      "description": "Vim script Language Server",
-      "requires": [
-        "cargo"
-      ],
       "root_uri_patterns": [
         ".vim/",
         "vimfiles/"

@@ -113,6 +113,7 @@ You can change the directory to install servers by set `g:lsp_settings_servers_d
 | GDScript          | godot                               |    Yes    |      Yes      |
 | Gleam             | gleam                               |    Yes    |      Yes      |
 | GLSL              | glslls                              |    Yes    |      Yes      |
+| GLSL              | glsl_analyzer                       |    Yes    |      Yes      |
 | Go                | gopls                               |    Yes    |      Yes      |
 | Go                | golangci-lint-langserver            |    Yes    |      Yes      |
 | GraphQL           | graphql-language-service-cli        |    Yes    |      Yes      |
@@ -178,7 +179,6 @@ You can change the directory to install servers by set `g:lsp_settings_servers_d
 | Python            | pylyzer                             |    Yes    |      Yes      |
 | Python            | pyrefly                             |    Yes    |      Yes      |
 | Python            | ruff                                |    Yes    |      Yes      |
-| Python            | ruff-lsp                            |    Yes    |      Yes      |
 | Python            | ty                                  |    Yes    |      Yes      |
 | Python            | zuban                               |    Yes    |      Yes      |
 | Python            | basedpyright-langserver             |    Yes    |      Yes      |
@@ -525,6 +525,8 @@ Or put `.vim-lsp-settings/settings.json` in your project root directory.
   }
 }
 ```
+
+`efm-langserver` is disabled by default, so `:LspInstallServer efm-langserver` reports that it is disabled until you enable it with `'disabled': v:false` (or `"disabled": false` in `settings.json`) as above.
 
 If you already have the dart analysis server installed but it is not in your
 path, you can still configure the settings to use it. Use the vimscript below
